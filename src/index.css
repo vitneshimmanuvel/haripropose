@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,300..900;1,300..900&family=Inter:wght@300;400;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-cursive: "Great Vibes", cursive;
+  
+  --color-rose-gold: #e7bcb3;
+  --color-petal: #ff4d6d;
+}
+
+body {
+  overflow: hidden;
+  background-color: #fff0f3;
+  color: #590d22;
+  font-family: var(--font-sans);
+}
+
+.rose-petal-bg {
+  background-image: linear-gradient(rgba(255, 240, 243, 0.8), rgba(255, 240, 243, 0.8)), 
+    url('https://picsum.photos/seed/roses/1920/1080?blur=2');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
